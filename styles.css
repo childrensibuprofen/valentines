@@ -1,0 +1,188 @@
+.completed {
+    text-decoration: line-through;
+    color: #ffedda;
+    border: 1px solid #ffedda; 
+}
+@font-face{
+    font-family:'Myfont';
+    src: url(Handwriting-Regular.ttf)
+}
+body {
+    background-image: url('agnes3.png') ; 
+    font-family: 'Myfont';
+    text-align: center;
+    margin-top: 30px; 
+    background-position: center; 
+    background-size: cover; 
+}
+
+#todo-container {
+    font-size: 60px ;
+    background-image: url('header.png');
+    background-size: cover;        /* Makes image cover the whole div */
+    background-position: center;   /* Centers the image */
+    background-repeat: no-repeat;  /* Prevents repeating */
+    width: 450px;
+    height: 200px; 
+    margin: 0 auto; 
+    margin-bottom: 10px; 
+    border: 0px solid #6e031d;
+    padding: 0px;
+    color: #6e031d; 
+    border-radius: 0px/ 0px; 
+
+    /* Center text */
+    display: flex;
+    justify-content: center;  /* horizontal center */
+    align-items: flex-start;      /* vertical center */
+    text-align: center;   /* important for multi-line */
+    padding-bottom: 100px; 
+    line-height: 0.5
+    
+}
+
+#todo-container h1 {
+  max-width: 200px;
+  padding-bottom: 10px;
+  margin: 0 auto;   
+  margin-top: 55px;
+}
+
+#header {
+    margin: 5px;
+    font-size: 40px;
+    text-align: center; 
+}
+
+h1 {
+    margin-bottom:20px; 
+}
+h2 {
+    font-size: 100px; 
+    margin:10px ; 
+    color: #ffedda
+}
+
+#task-counters {
+  font-size: 50px ; 
+  color: #6e031d;
+  width: 800px ; 
+  background-color: #ffedda ; 
+  background-position: center;   /* Centers the image */
+  border-radius: 5px;
+  text-align: center;
+  margin: 0 auto ;
+}
+
+#input-box{
+    font-family:'Myfont' ; 
+    width: 400px;
+    padding: 10px;
+    border: 0px solid #ffedda ; 
+    border-radius: 5px;
+    font-size: 50px ; 
+    color: #6e031d; 
+    background-color: #ffedda;
+
+}
+
+#input-box::placeholder {
+  color:#6e031d
+}
+
+
+
+#input-button {
+  font-family: 'Myfont' ; 
+  font-size: 40px;
+  cursor: pointer;
+  transition: 0.4s;
+  width: 60px;
+  height: 60px;
+  padding: 18px;
+  border: none;
+  border-radius: 5px;
+  color: #6e031d;
+  background-color: #ffedda;
+}
+
+#input-button:hover {
+  background-color: #6e031d; 
+  color: #ffedda
+}
+
+ul {
+  list-style: none;
+  padding: 10px;
+  margin-top: 20px;
+  text-align:left;
+}
+
+li {
+width: 500px ; 
+background: #6e031d;
+font-size: 60px ; 
+border: 3px solid#ffedda;
+color: #ffedda ; 
+border-radius: 50px;
+margin:0 auto; 
+margin-bottom: 10px;
+padding: 10px;
+margin-top: 10px;
+background-position: center;
+}
+
+.edit-btn, .delete-btn {
+  font-size: 60px ; 
+  float: right;
+  color:#ffedda;
+  cursor: pointer;
+  margin-right: 25px ;
+  border: none;
+  padding: 0px;
+  text-align: center ; 
+  background: none;
+}
+
+input[type="checkbox"] {
+  appearance: none;         /* Remove default style */
+  -webkit-appearance: none; /* For Safari */
+  
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ffedda;  /* Your custom border */
+  border-radius: 4px;       /* Optional rounded corners */
+  cursor: pointer;
+  background-color: #ffedda;
+  margin-left: 10px ; 
+  
+}
+
+
+.completed {
+  text-decoration: line-through;
+  color: #ffedda;
+  font-size: 60px ; 
+  border: 3px solid #ffedda;
+}
+
+#clearall {
+  font-family: 'Myfont' ; 
+  font-size: 40px;
+  cursor: pointer;
+  transition: 0.4s;
+  padding: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ffedda;
+  color: #6e031d ; 
+}
+
+hr {
+    border: none;              /* remove default style */
+    height: 3px;               /* thickness */
+    background-color: #ffedda  ;  /* your color */
+    width: 800px ; 
+}
